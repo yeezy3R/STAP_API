@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Segredos (chaves, passwords) - nunca enviar para o GitHub
+appsettings.Local.json
+**/appsettings.Local.json
+.env
